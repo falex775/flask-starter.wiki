@@ -1,0 +1,8 @@
+# Welcome to the flask-starter wiki!
+
+
+## Prompts
+
+9/17/2026
+
+In contacts and deals routes, add a timeline endpoint and a corresponding href link in the SPA. These links should open the respective timeline pages for the contact/deal, displaying activities in descending chronological order.
