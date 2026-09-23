@@ -2,6 +2,11 @@
 
 
 ## Prompts
+9/24/2026
+
+Make the following changes in index.html
+1. Add industry field to Edit/Add contact forms
+2. Change pie chart in dashboard to 'Deal value by Industry'
 
 9/17/2026
 
